@@ -1,0 +1,126 @@
+{
+ "method": "linear_90",
+ "spec": {
+  "kind": "linear",
+  "w": 90
+ },
+ "epsilon": 0.01,
+ "horizons": [
+  1,
+  7,
+  14,
+  30
+ ],
+ "train_end": "2025-12-31",
+ "note": "trend is causal (info<=origin); constants per series from training rows only; frozen for val/test/forecast",
+ "selection": [
+  {
+   "method": "rolling_mean_90",
+   "horizon": 1,
+   "val_MAE_HistGB_reconstructed": 1.9196863188314486,
+   "val_MAE_persistence_plus_trend": 0.7459859060933445,
+   "val_MAE_trend_only": 12.515016555786133,
+   "n_nonpositive_P_val": 1179,
+   "train_P_min": 0.00999630835748122
+  },
+  {
+   "method": "rolling_mean_90",
+   "horizon": 7,
+   "val_MAE_HistGB_reconstructed": 5.680964085217478,
+   "val_MAE_persistence_plus_trend": 4.112503778686035,
+   "val_MAE_trend_only": 13.74441146850586,
+   "n_nonpositive_P_val": 1286,
+   "train_P_min": 0.00999630835748122
+  },
+  {
+   "method": "rolling_mean_90",
+   "horizon": 14,
+   "val_MAE_HistGB_reconstructed": 8.472760853711788,
+   "val_MAE_persistence_plus_trend": 7.129663832601857,
+   "val_MAE_trend_only": 15.027043342590332,
+   "n_nonpositive_P_val": 1441,
+   "train_P_min": 0.009996386076274177
+  },
+  {
+   "method": "linear_90",
+   "horizon": 1,
+   "val_MAE_HistGB_reconstructed": 1.5870088632608599,
+   "val_MAE_persistence_plus_trend": 0.9838757017105297,
+   "val_MAE_trend_only": 8.724413871765137,
+   "n_nonpositive_P_val": 701,
+   "train_P_min": 0.009997475917836951
+  },
+  {
+   "method": "linear_90",
+   "horizon": 7,
+   "val_MAE_HistGB_reconstructed": 5.80712896353084,
+   "val_MAE_persistence_plus_trend": 5.439313207810699,
+   "val_MAE_trend_only": 11.174826622009277,
+   "n_nonpositive_P_val": 926,
+   "train_P_min": 0.009995662824346496
+  },
+  {
+   "method": "linear_90",
+   "horizon": 14,
+   "val_MAE_HistGB_reconstructed": 8.42355807740592,
+   "val_MAE_persistence_plus_trend": 9.615327644663843,
+   "val_MAE_trend_only": 13.795210838317871,
+   "n_nonpositive_P_val": 1215,
+   "train_P_min": 0.009992622124116224
+  },
+  {
+   "method": "linear_180",
+   "horizon": 1,
+   "val_MAE_HistGB_reconstructed": 1.6517682673715421,
+   "val_MAE_persistence_plus_trend": 0.9055806116323477,
+   "val_MAE_trend_only": 11.670417785644531,
+   "n_nonpositive_P_val": 1814,
+   "train_P_min": 0.00999999999999801
+  },
+  {
+   "method": "linear_180",
+   "horizon": 7,
+   "val_MAE_HistGB_reconstructed": 6.051862424112864,
+   "val_MAE_persistence_plus_trend": 5.024152094170301,
+   "val_MAE_trend_only": 13.196150779724121,
+   "n_nonpositive_P_val": 1984,
+   "train_P_min": 0.009995662824346496
+  },
+  {
+   "method": "linear_180",
+   "horizon": 14,
+   "val_MAE_HistGB_reconstructed": 8.934570068365824,
+   "val_MAE_persistence_plus_trend": 8.65117240466376,
+   "val_MAE_trend_only": 14.823022842407227,
+   "n_nonpositive_P_val": 2151,
+   "train_P_min": 0.009992622124116224
+  },
+  {
+   "method": "holt_damped",
+   "horizon": 1,
+   "val_MAE_HistGB_reconstructed": 1.9909618495173678,
+   "val_MAE_persistence_plus_trend": 0.8473041162623416,
+   "val_MAE_trend_only": 3.539931297302246,
+   "n_nonpositive_P_val": 418,
+   "train_P_min": 0.009996517418011663
+  },
+  {
+   "method": "holt_damped",
+   "horizon": 7,
+   "val_MAE_HistGB_reconstructed": 5.825534360626125,
+   "val_MAE_persistence_plus_trend": 4.503339168625249,
+   "val_MAE_trend_only": 6.0198774337768555,
+   "n_nonpositive_P_val": 645,
+   "train_P_min": 0.009995577611014994
+  },
+  {
+   "method": "holt_damped",
+   "horizon": 14,
+   "val_MAE_HistGB_reconstructed": 8.389568651462875,
+   "val_MAE_persistence_plus_trend": 7.651648245467342,
+   "val_MAE_trend_only": 8.330948829650879,
+   "n_nonpositive_P_val": 755,
+   "train_P_min": 0.009994132755927865
+  }
+ ]
+}

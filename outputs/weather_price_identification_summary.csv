@@ -1,0 +1,3 @@
+representation,n_vars,sig_raw,sig_partial_dow_trend,sig_partial_month,max_abs_pearson,max_abs_partial_month
+"Actual price index (log MRP, series-demeaned)",13,5,4,0,0.38149959327510263,0.1649128081653226
+Positive adjusted detrended price index (series-demeaned detrended price / mean trend),13,1,1,0,0.255590544842149,0.12191674177255554

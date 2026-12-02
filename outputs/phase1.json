@@ -1,0 +1,483 @@
+{
+ "rows": 161587,
+ "cols": 40,
+ "stores": [
+  "Avishar",
+  "Axis",
+  "NTS",
+  "Quest",
+  "South City",
+  "Tolly Club"
+ ],
+ "n_items": 61,
+ "date_min": "2024-01-01",
+ "date_max": "2026-08-31",
+ "n_dates": 974,
+ "expected_days": 974,
+ "missing_calendar_dates": [],
+ "missing_values": {},
+ "full_dup_rows": 0,
+ "key_dup_rows": 0,
+ "neg_sold": 39,
+ "neg_supply": 0,
+ "zero_sold": 26854,
+ "zero_supply": 27212,
+ "zero_mrp_or_neg": 0,
+ "sold_gt_supply": 43081,
+ "dtypes_nonnumeric": {
+  "Day": "object",
+  "Wind Direction": "object",
+  "Weather Description": "object",
+  "Store": "object",
+  "Item Name": "object"
+ },
+ "outliers_iqr_Supply Qty": 2635,
+ "Supply Qty_desc": {
+  "count": 161587.0,
+  "mean": 4.426,
+  "std": 5.943,
+  "min": 0.0,
+  "25%": 1.0,
+  "50%": 3.0,
+  "75%": 6.0,
+  "max": 221.0
+ },
+ "outliers_iqr_Sold Qty": 3589,
+ "Sold Qty_desc": {
+  "count": 161587.0,
+  "mean": 3.753,
+  "std": 5.414,
+  "min": -3.0,
+  "25%": 1.0,
+  "50%": 2.0,
+  "75%": 5.0,
+  "max": 211.0
+ },
+ "outliers_iqr_MRP": 1906,
+ "MRP_desc": {
+  "count": 161587.0,
+  "mean": 46.95,
+  "std": 29.849,
+  "min": 5.0,
+  "25%": 29.0,
+  "50%": 39.0,
+  "75%": 59.0,
+  "max": 299.0
+ },
+ "store_table": {
+  "Avishar": {
+   "rows": "27451",
+   "items": "60",
+   "d0": "2024-01-01",
+   "d1": "2026-08-31"
+  },
+  "Axis": {
+   "rows": "28383",
+   "items": "61",
+   "d0": "2024-01-01",
+   "d1": "2026-08-31"
+  },
+  "NTS": {
+   "rows": "25899",
+   "items": "61",
+   "d0": "2024-01-01",
+   "d1": "2026-08-31"
+  },
+  "Quest": {
+   "rows": "27944",
+   "items": "61",
+   "d0": "2024-01-01",
+   "d1": "2026-08-31"
+  },
+  "South City": {
+   "rows": "30456",
+   "items": "61",
+   "d0": "2024-01-01",
+   "d1": "2026-08-31"
+  },
+  "Tolly Club": {
+   "rows": "21454",
+   "items": "60",
+   "d0": "2024-01-01",
+   "d1": "2026-08-31"
+  }
+ },
+ "n_store_item": 364,
+ "store_item_len": {
+  "count": 364.0,
+  "mean": 443.9,
+  "std": 287.4,
+  "min": 1.0,
+  "25%": 189.5,
+  "50%": 413.0,
+  "75%": 710.0,
+  "max": 960.0
+ },
+ "weather_vary_within_date_max_unique": {
+  "Min Temp (\u00b0C)": 1,
+  "Max Temp (\u00b0C)": 1,
+  "Avg Temp (\u00b0C)": 1,
+  "Total Snow (cm)": 1,
+  "Sun Hours": 1,
+  "UV Index": 1,
+  "Temperature (\u00b0C)": 1,
+  "Wind Speed (km/h)": 1,
+  "Wind Degree": 1,
+  "Wind Direction": 1,
+  "Weather Code": 1,
+  "Weather Description": 1,
+  "Precipitation (mm)": 1,
+  "Humidity (%)": 1,
+  "Visibility (km)": 1,
+  "Pressure (hPa)": 1,
+  "Cloud Cover (%)": 1,
+  "Heat Index (\u00b0C)": 1,
+  "Dew Point (\u00b0C)": 1,
+  "Wind Chill (\u00b0C)": 1,
+  "Wind Gust (km/h)": 1,
+  "Feels Like (\u00b0C)": 1,
+  "Chance of Rain (%)": 1,
+  "Chance of Rem Dry (%)": 1,
+  "Chance of Windy (%)": 1,
+  "Chance of Overcast (%)": 1,
+  "Chance of Sunshine (%)": 1,
+  "Chance of Frost (%)": 1,
+  "Chance of High Temp (%)": 1,
+  "Chance of Fog (%)": 1,
+  "Chance of Snow (%)": 1,
+  "Chance of Thunder (%)": 1,
+  "UV Index.1": 1
+ },
+ "weather_unique_per_date_store": 1,
+ "identical_weather_cols": [
+  [
+   "Max Temp (\u00b0C)",
+   "Temperature (\u00b0C)"
+  ],
+  [
+   "Total Snow (cm)",
+   "Chance of Rain (%)"
+  ],
+  [
+   "Total Snow (cm)",
+   "Chance of Rem Dry (%)"
+  ],
+  [
+   "Total Snow (cm)",
+   "Chance of Windy (%)"
+  ],
+  [
+   "Total Snow (cm)",
+   "Chance of Overcast (%)"
+  ],
+  [
+   "Total Snow (cm)",
+   "Chance of Sunshine (%)"
+  ],
+  [
+   "Total Snow (cm)",
+   "Chance of Frost (%)"
+  ],
+  [
+   "Total Snow (cm)",
+   "Chance of High Temp (%)"
+  ],
+  [
+   "Total Snow (cm)",
+   "Chance of Fog (%)"
+  ],
+  [
+   "Total Snow (cm)",
+   "Chance of Snow (%)"
+  ],
+  [
+   "Total Snow (cm)",
+   "Chance of Thunder (%)"
+  ],
+  [
+   "UV Index",
+   "UV Index.1"
+  ],
+  [
+   "Chance of Rain (%)",
+   "Chance of Rem Dry (%)"
+  ],
+  [
+   "Chance of Rain (%)",
+   "Chance of Windy (%)"
+  ],
+  [
+   "Chance of Rain (%)",
+   "Chance of Overcast (%)"
+  ],
+  [
+   "Chance of Rain (%)",
+   "Chance of Sunshine (%)"
+  ],
+  [
+   "Chance of Rain (%)",
+   "Chance of Frost (%)"
+  ],
+  [
+   "Chance of Rain (%)",
+   "Chance of High Temp (%)"
+  ],
+  [
+   "Chance of Rain (%)",
+   "Chance of Fog (%)"
+  ],
+  [
+   "Chance of Rain (%)",
+   "Chance of Snow (%)"
+  ],
+  [
+   "Chance of Rain (%)",
+   "Chance of Thunder (%)"
+  ],
+  [
+   "Chance of Rem Dry (%)",
+   "Chance of Windy (%)"
+  ],
+  [
+   "Chance of Rem Dry (%)",
+   "Chance of Overcast (%)"
+  ],
+  [
+   "Chance of Rem Dry (%)",
+   "Chance of Sunshine (%)"
+  ],
+  [
+   "Chance of Rem Dry (%)",
+   "Chance of Frost (%)"
+  ],
+  [
+   "Chance of Rem Dry (%)",
+   "Chance of High Temp (%)"
+  ],
+  [
+   "Chance of Rem Dry (%)",
+   "Chance of Fog (%)"
+  ],
+  [
+   "Chance of Rem Dry (%)",
+   "Chance of Snow (%)"
+  ],
+  [
+   "Chance of Rem Dry (%)",
+   "Chance of Thunder (%)"
+  ],
+  [
+   "Chance of Windy (%)",
+   "Chance of Overcast (%)"
+  ],
+  [
+   "Chance of Windy (%)",
+   "Chance of Sunshine (%)"
+  ],
+  [
+   "Chance of Windy (%)",
+   "Chance of Frost (%)"
+  ],
+  [
+   "Chance of Windy (%)",
+   "Chance of High Temp (%)"
+  ],
+  [
+   "Chance of Windy (%)",
+   "Chance of Fog (%)"
+  ],
+  [
+   "Chance of Windy (%)",
+   "Chance of Snow (%)"
+  ],
+  [
+   "Chance of Windy (%)",
+   "Chance of Thunder (%)"
+  ],
+  [
+   "Chance of Overcast (%)",
+   "Chance of Sunshine (%)"
+  ],
+  [
+   "Chance of Overcast (%)",
+   "Chance of Frost (%)"
+  ],
+  [
+   "Chance of Overcast (%)",
+   "Chance of High Temp (%)"
+  ],
+  [
+   "Chance of Overcast (%)",
+   "Chance of Fog (%)"
+  ],
+  [
+   "Chance of Overcast (%)",
+   "Chance of Snow (%)"
+  ],
+  [
+   "Chance of Overcast (%)",
+   "Chance of Thunder (%)"
+  ],
+  [
+   "Chance of Sunshine (%)",
+   "Chance of Frost (%)"
+  ],
+  [
+   "Chance of Sunshine (%)",
+   "Chance of High Temp (%)"
+  ],
+  [
+   "Chance of Sunshine (%)",
+   "Chance of Fog (%)"
+  ],
+  [
+   "Chance of Sunshine (%)",
+   "Chance of Snow (%)"
+  ],
+  [
+   "Chance of Sunshine (%)",
+   "Chance of Thunder (%)"
+  ],
+  [
+   "Chance of Frost (%)",
+   "Chance of High Temp (%)"
+  ],
+  [
+   "Chance of Frost (%)",
+   "Chance of Fog (%)"
+  ],
+  [
+   "Chance of Frost (%)",
+   "Chance of Snow (%)"
+  ],
+  [
+   "Chance of Frost (%)",
+   "Chance of Thunder (%)"
+  ],
+  [
+   "Chance of High Temp (%)",
+   "Chance of Fog (%)"
+  ],
+  [
+   "Chance of High Temp (%)",
+   "Chance of Snow (%)"
+  ],
+  [
+   "Chance of High Temp (%)",
+   "Chance of Thunder (%)"
+  ],
+  [
+   "Chance of Fog (%)",
+   "Chance of Snow (%)"
+  ],
+  [
+   "Chance of Fog (%)",
+   "Chance of Thunder (%)"
+  ],
+  [
+   "Chance of Snow (%)",
+   "Chance of Thunder (%)"
+  ]
+ ],
+ "high_corr_pairs_gt_0.95_unique_dates": [
+  [
+   "Min Temp (\u00b0C)",
+   "Heat Index (\u00b0C)",
+   0.968
+  ],
+  [
+   "Min Temp (\u00b0C)",
+   "Feels Like (\u00b0C)",
+   0.969
+  ],
+  [
+   "Max Temp (\u00b0C)",
+   "Temperature (\u00b0C)",
+   1.0
+  ],
+  [
+   "Avg Temp (\u00b0C)",
+   "Heat Index (\u00b0C)",
+   0.951
+  ],
+  [
+   "Avg Temp (\u00b0C)",
+   "Wind Chill (\u00b0C)",
+   0.99
+  ],
+  [
+   "Avg Temp (\u00b0C)",
+   "Feels Like (\u00b0C)",
+   0.953
+  ],
+  [
+   "UV Index",
+   "UV Index.1",
+   1.0
+  ],
+  [
+   "Wind Speed (km/h)",
+   "Wind Gust (km/h)",
+   0.961
+  ],
+  [
+   "Heat Index (\u00b0C)",
+   "Wind Chill (\u00b0C)",
+   0.953
+  ],
+  [
+   "Heat Index (\u00b0C)",
+   "Feels Like (\u00b0C)",
+   0.999
+  ],
+  [
+   "Wind Chill (\u00b0C)",
+   "Feels Like (\u00b0C)",
+   0.955
+  ]
+ ],
+ "constant_weather_cols": [
+  "Total Snow (cm)",
+  "Chance of Rain (%)",
+  "Chance of Rem Dry (%)",
+  "Chance of Windy (%)",
+  "Chance of Overcast (%)",
+  "Chance of Sunshine (%)",
+  "Chance of Frost (%)",
+  "Chance of High Temp (%)",
+  "Chance of Fog (%)",
+  "Chance of Snow (%)",
+  "Chance of Thunder (%)"
+ ],
+ "items_with_price_change_pct": 96.7,
+ "mrp_range_ratio_median": 2.81,
+ "day_name_mismatch": 161587,
+ "day_values": [
+  "Mon",
+  "Tue",
+  "Wed",
+  "Thu",
+  "Fri",
+  "Sat",
+  "Sun"
+ ],
+ "neg_by_store": {
+  "South City": 14,
+  "Axis": 11,
+  "NTS": 7,
+  "Tolly Club": 4,
+  "Quest": 2,
+  "Avishar": 1
+ },
+ "neg_summary": {
+  "count": 39.0,
+  "mean": -1.28,
+  "std": 0.6,
+  "min": -3.0,
+  "25%": -1.0,
+  "50%": -1.0,
+  "75%": -1.0,
+  "max": -1.0
+ },
+ "neg_first_date_of_series": 0
+}

@@ -1,0 +1,26 @@
+[
+ [
+  "Q1. Which representation gives more accurate price forecasts?",
+  "On identical test rows the best detrended-mode model (chosen on validation) beat the best actual-mode model in none of the horizon(s) by test MAE. 1d: actual 0.614 (Naive (last observed MRP)) vs detrended 0.846 (Detrended persistence (P = last P)). 7d: actual 3.281 (Naive (last observed MRP)) vs detrended 4.144 (RandomForest (tuned)). 14d: actual 5.724 (Naive (last observed MRP)) vs detrended 6.919 (HistGB (tuned)). 30d: actual 9.747 (Naive (last observed MRP)) vs detrended 10.770 (HistGB (tuned)). Errors are identical in P-space and in actual rupees because trend and constant cancel in reconstruction, so MAE/RMSE are directly comparable; WAPE uses actual-price denominators in both."
+ ],
+ [
+  "Q2. Does detrending improve the ability to identify weather effects?",
+  "Weather-price associations (13 weather variables, FDR): actual price index: 5 significant raw, 4 after day-of-week/trend control, 0 after month control (max |partial r| with month control 0.16). Detrended index: 1, 1, 0 (max 0.12). Detrending does not reveal additional weather effects once seasonality is controlled. For demand, the weather contribution under each representation is in the weather-contribution rows of the table."
+ ],
+ [
+  "Q3. Does detrending improve demand prediction?",
+  "Paired week-block bootstrap of WAPE improvement (positive = detrended better). With the PREDICTED planned price: 1d -0.16 pts [CI -0.28, -0.03] *; 7d -0.45 pts [CI -1.02, +0.05]; 14d -0.41 pts [CI -0.89, +0.19]; 30d -0.24 pts [CI -0.79, +0.31]. History-only features: 1d -0.12 [-0.26, -0.00] *; 7d -0.27 [-0.72, +0.24]; 14d +0.14 [-0.18, +0.50]; 30d +0.94 [+0.45, +1.50] *. (* = interval excludes zero.)"
+ ],
+ [
+  "Q4. Which stores and items benefit most from detrending?",
+  "Price accuracy at 1 day: detrended better in 0/6 stores and 0/47 items. No item gained; least-worse items: LETTUCE (-0.8%), DRAGON FRUIT (-7.3%), AMARANTHUS GREEN (-9.1%), STRING BEANS (-9.5%), CAPSICUM COLOUR (-12.1%). Largest losses: BANANA FLOWER (-265.9%), PUMPKIN RED (-201.2%), BRINJAL LONG PURPLE LOOSE (-142.6%). Store-level changes: Avishar -39.1%, Axis -39.8%, NTS -35.8%, Quest -41.7%, South City -44.1%, Tolly Club -26.1%. Item-level differences are descriptive and not individually tested."
+ ],
+ [
+  "Q5. Does the detrended representation remove useful long-term price information?",
+  "Removing the trend and NOT supplying it separately (B4) changes WAPE versus the actual-price model (A0) by 1d -0.14 pts [-0.28, +0.01]; 7d +0.18 pts [-0.31, +0.73]; 14d -0.05 pts [-0.29, +0.16]; 30d +0.50 pts [-0.15, +1.15] (positive = detrended better). A negative value would mean useful long-term price information was lost."
+ ],
+ [
+  "Q6. Does retaining the trend as a separate feature improve results?",
+  "Adding the trend features (B3 vs B4, history-only): 1d +0.02 [-0.02, +0.07]; 7d -0.45 [-0.72, -0.12] *; 14d +0.19 [-0.09, +0.50]; 30d +0.44 [+0.00, +0.85] *. With planned price (B1 vs B2): 1d +0.13 [+0.03, +0.22] *; 7d +0.35 [+0.16, +0.54] *; 14d +0.60 [+0.35, +0.91] *; 30d +0.55 [+0.14, +1.07] *."
+ ]
+]

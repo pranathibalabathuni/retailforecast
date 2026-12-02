@@ -1,0 +1,9 @@
+horizon,comparison,WAPE_improvement_pts,CI95_lo,CI95_hi,significant
+1,Actual price (hist only): no weather -> nonlinear weather,0.7419284469355442,0.3974462847572429,1.026381088100289,True
+1,Detrended (hist+trend): no weather -> nonlinear weather,0.3841572708358983,0.19214880683285152,0.5998380003919899,True
+7,Actual price (hist only): no weather -> nonlinear weather,1.2957598548477345,0.5335280214497273,2.0146719105746427,True
+7,Detrended (hist+trend): no weather -> nonlinear weather,0.3978695068441735,-0.21305208867720335,1.083364703273907,False
+14,Actual price (hist only): no weather -> nonlinear weather,-0.00661708627513181,-0.2513851669355196,0.2994547069928555,False
+14,Detrended (hist+trend): no weather -> nonlinear weather,-0.12370928534341595,-0.4532322338016419,0.21298946051406653,False
+30,Actual price (hist only): no weather -> nonlinear weather,0.49718228633191874,0.08360483433317342,0.8978246486155433,True
+30,Detrended (hist+trend): no weather -> nonlinear weather,0.2995052777565107,-0.12643880156398213,0.7687637866794862,False

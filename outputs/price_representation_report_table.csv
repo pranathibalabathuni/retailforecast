@@ -1,0 +1,70 @@
+Evaluation Area,Horizon (days),Actual Price,Positive Adjusted Detrended Price,Model(s) / note
+Price MAE (Rs),1,0.614065180102916,0.84611621243394,Naive (last observed MRP) | Detrended persistence (P = last P)
+Price RMSE (Rs),1,4.09492846189793,4.120863366543893,Naive (last observed MRP) | Detrended persistence (P = last P)
+Price WAPE (%),1,1.125630602192514,1.550998709236766,Naive (last observed MRP) | Detrended persistence (P = last P)
+Price forecast bias (%),1,-0.2055326680275069,-0.1484248799284985,Naive (last observed MRP) | Detrended persistence (P = last P)
+Price MAE (Rs),7,3.280787287829541,4.143830507752289,Naive (last observed MRP) | RandomForest (tuned)
+Price RMSE (Rs),7,9.417093714449509,9.239793860992297,Naive (last observed MRP) | RandomForest (tuned)
+Price WAPE (%),7,6.014786197672907,7.59703460080566,Naive (last observed MRP) | RandomForest (tuned)
+Price forecast bias (%),7,-0.8877015349804559,-0.0197346606868308,Naive (last observed MRP) | RandomForest (tuned)
+Price MAE (Rs),14,5.724268689057421,6.919283100182145,Naive (last observed MRP) | HistGB (tuned)
+Price RMSE (Rs),14,12.182237719487292,12.501349429122046,Naive (last observed MRP) | HistGB (tuned)
+Price WAPE (%),14,10.494509177853974,12.68537239313069,Naive (last observed MRP) | HistGB (tuned)
+Price forecast bias (%),14,-1.1917678634829911,1.9957848758290195,Naive (last observed MRP) | HistGB (tuned)
+Price MAE (Rs),30,9.746963471350522,10.769729008863216,Naive (last observed MRP) | HistGB (tuned)
+Price RMSE (Rs),30,15.87730647162128,16.71738583811648,Naive (last observed MRP) | HistGB (tuned)
+Price WAPE (%),30,17.875709882626115,19.75143867552287,Naive (last observed MRP) | HistGB (tuned)
+Price forecast bias (%),30,-1.7454541841049227,3.855782734570912,Naive (last observed MRP) | HistGB (tuned)
+"Demand, planned price = PREDICTED price: MAE",1,1.5984096920520143,1.6045868011228763,HistGB-Poisson | HistGB-Poisson
+"Demand, planned price = PREDICTED price: RMSE",1,2.3330167892814813,2.3468598290061102,HistGB-Poisson | HistGB-Poisson
+"Demand, planned price = PREDICTED price: WAPE (%)",1,41.6593880711958,41.82038220506568,HistGB-Poisson | HistGB-Poisson
+"Demand, history-only price features: MAE",1,1.6058831283748185,1.610430129243591,HistGB-Poisson | HistGB-Poisson
+"Demand, history-only price features: RMSE",1,2.3412203903091,2.354141575642971,HistGB-Poisson | HistGB-Poisson
+"Demand, history-only price features: WAPE (%)",1,41.85416841164617,41.97267699845853,HistGB-Poisson | HistGB-Poisson
+"Demand, planned price = PREDICTED price: MAE",7,1.7270368114285064,1.7444546104195704,HistGB-Poisson | HistGB-Poisson
+"Demand, planned price = PREDICTED price: RMSE",7,2.6013652105335217,2.6529193216098563,HistGB-Poisson | HistGB-Poisson
+"Demand, planned price = PREDICTED price: WAPE (%)",7,45.01179960200059,45.46576009230723,HistGB-Poisson | HistGB-Poisson
+"Demand, history-only price features: MAE",7,1.7746085094141284,1.7850189049709249,HistGB-Poisson | HistGB-Poisson
+"Demand, history-only price features: RMSE",7,2.6788948318705166,2.712069016962467,HistGB-Poisson | HistGB-Poisson
+"Demand, history-only price features: WAPE (%)",7,46.25166184598169,46.52298822158598,HistGB-Poisson | HistGB-Poisson
+"Demand, planned price = PREDICTED price: MAE",14,1.7718721616312625,1.787786122594971,HistGB-Poisson | HistGB-Poisson
+"Demand, planned price = PREDICTED price: RMSE",14,2.726339915786222,2.74677617365754,HistGB-Poisson | HistGB-Poisson
+"Demand, planned price = PREDICTED price: WAPE (%)",14,46.18034435163028,46.59511027730849,HistGB-Poisson | HistGB-Poisson
+"Demand, history-only price features: MAE",14,1.8096366333666267,1.8041675634282843,HistGB-Poisson | HistGB-Poisson
+"Demand, history-only price features: RMSE",14,2.7613305667446517,2.7577220300422622,HistGB-Poisson | HistGB-Poisson
+"Demand, history-only price features: WAPE (%)",14,47.164600635329066,47.02206014143516,HistGB-Poisson | HistGB-Poisson
+"Demand, planned price = PREDICTED price: MAE",30,1.8567193562703623,1.8659048283465416,HistGB-Poisson | HistGB-Poisson
+"Demand, planned price = PREDICTED price: RMSE",30,2.874106270742186,2.9047230798131585,HistGB-Poisson | HistGB-Poisson
+"Demand, planned price = PREDICTED price: WAPE (%)",30,48.391718710656335,48.63111987779229,HistGB-Poisson | HistGB-Poisson
+"Demand, history-only price features: MAE",30,1.8942789336985524,1.858248393685228,HistGB-Poisson | HistGB-Poisson
+"Demand, history-only price features: RMSE",30,2.8946833632299254,2.8511966100315047,HistGB-Poisson | HistGB-Poisson
+"Demand, history-only price features: WAPE (%)",30,49.37063482937827,48.43157004749319,HistGB-Poisson | HistGB-Poisson
+Weather contribution (WAPE points gained by nonlinear weather features),1,0.7419284469355442,0.3841572708358983,"CI95 [0.40, 1.03]; CI95 [0.19, 0.60]"
+Weather contribution (WAPE points gained by nonlinear weather features),7,1.2957598548477345,0.3978695068441735,"CI95 [0.53, 2.01]; CI95 [-0.21, 1.08]"
+Weather contribution (WAPE points gained by nonlinear weather features),14,-0.0066170862751318,-0.1237092853434159,"CI95 [-0.25, 0.30]; CI95 [-0.45, 0.21]"
+Weather contribution (WAPE points gained by nonlinear weather features),30,0.4971822863319187,0.2995052777565107,"CI95 [0.08, 0.90]; CI95 [-0.13, 0.77]"
+Price-demand relationship: coefficient of log(Sold) on price (A: log MRP elasticity-type; B: per Rs of detrended price),all,-0.5951322560027648,-0.0029350698413236,"A CI [-0.631,-0.559] p=0; B CI [-0.0047,-0.0012] p=0.001 (association, not causal; different units)"
+Store-level price MAE: stores where detrended is better,1,6 of 6 (actual better),0 of 6,
+Item-level price MAE: items where detrended is better,1,47 of 47 (actual better),0 of 47,
+Store-level price MAE: stores where detrended is better,7,6 of 6 (actual better),0 of 6,
+Item-level price MAE: items where detrended is better,7,43 of 47 (actual better),4 of 47,
+Store-level price MAE: stores where detrended is better,14,6 of 6 (actual better),0 of 6,
+Item-level price MAE: items where detrended is better,14,34 of 47 (actual better),13 of 47,
+Store-level price MAE: stores where detrended is better,30,6 of 6 (actual better),0 of 6,
+Item-level price MAE: items where detrended is better,30,31 of 47 (actual better),16 of 47,
+Store-level demand WAPE (planned price (predicted)): stores where detrended is better,1,5 of 6 (actual better),1 of 6,
+Item-level demand WAPE (planned price (predicted)): items where detrended is better,1,32 of 47 (actual better),15 of 47,
+Store-level demand WAPE (history only): stores where detrended is better,1,6 of 6 (actual better),0 of 6,
+Item-level demand WAPE (history only): items where detrended is better,1,25 of 47 (actual better),22 of 47,
+Store-level demand WAPE (planned price (predicted)): stores where detrended is better,7,5 of 6 (actual better),1 of 6,
+Item-level demand WAPE (planned price (predicted)): items where detrended is better,7,27 of 47 (actual better),20 of 47,
+Store-level demand WAPE (history only): stores where detrended is better,7,5 of 6 (actual better),1 of 6,
+Item-level demand WAPE (history only): items where detrended is better,7,25 of 47 (actual better),22 of 47,
+Store-level demand WAPE (planned price (predicted)): stores where detrended is better,14,4 of 6 (actual better),2 of 6,
+Item-level demand WAPE (planned price (predicted)): items where detrended is better,14,28 of 47 (actual better),19 of 47,
+Store-level demand WAPE (history only): stores where detrended is better,14,3 of 6 (actual better),3 of 6,
+Item-level demand WAPE (history only): items where detrended is better,14,31 of 47 (actual better),16 of 47,
+Store-level demand WAPE (planned price (predicted)): stores where detrended is better,30,3 of 6 (actual better),3 of 6,
+Item-level demand WAPE (planned price (predicted)): items where detrended is better,30,25 of 47 (actual better),22 of 47,
+Store-level demand WAPE (history only): stores where detrended is better,30,0 of 6 (actual better),6 of 6,
+Item-level demand WAPE (history only): items where detrended is better,30,21 of 47 (actual better),26 of 47,

@@ -1,0 +1,19 @@
+outcome,model,n,clusters,within_R2,n_params,increment_test,F,df1,p_value
+Demand: log1p(Sold Qty),"M0 controls (FE, dow, trend)",161548,140,0.03647781220788637,7,,,0,
+Demand: log1p(Sold Qty),M1 + linear weather,161548,140,0.0528956981736054,11,added block,25.0835762693269,4,1.2212453270876722e-15
+Demand: log1p(Sold Qty),"M2 + quadratic (T2,H2)",161548,140,0.053268446031218386,13,added block,1.2044712537670057,2,0.3029603813351335
+Demand: log1p(Sold Qty),M3 + store x weather,161548,140,0.05442292605128962,38,added block,3.3487273265587993,25,3.0721629150631813e-06
+Demand: log1p(Sold Qty),M4 + category x weather,161548,140,0.0693444507564448,78,added block,14.131702566803005,40,0.0
+Demand: log1p(Sold Qty),M5 = M2 + month dummies (seasonal control),161548,140,0.059619712083966214,24,added block,0.9811360597882911,6,0.44044825579563296
+Price: log(MRP),"M0 controls (FE, dow, trend)",161548,140,0.051704979643511395,7,,,0,
+Price: log(MRP),M1 + linear weather,161548,140,0.10293149587845662,11,added block,29.652526826770217,4,0.0
+Price: log(MRP),"M2 + quadratic (T2,H2)",161548,140,0.10593126698243494,13,added block,2.705142086626905,2,0.07038159373904507
+Price: log(MRP),M3 + store x weather,161548,140,0.10606087182111223,38,added block,3.283342444180924,25,4.47757156374351e-06
+Price: log(MRP),M4 + category x weather,161548,140,0.15119171451548608,78,added block,29.4532978463722,40,0.0
+Price: log(MRP),M5 = M2 + month dummies (seasonal control),161548,140,0.17070769130794328,24,added block,3.1842123400402316,6,0.005856273258385114
+Supply: log1p(Supply Qty),"M0 controls (FE, dow, trend)",161548,140,0.01666915600631047,7,,,0,
+Supply: log1p(Supply Qty),M1 + linear weather,161548,140,0.02866803579178001,11,added block,19.565258613139655,4,8.606448886894214e-13
+Supply: log1p(Supply Qty),"M2 + quadratic (T2,H2)",161548,140,0.029629846785279357,13,added block,3.253694883610113,2,0.04159275034868837
+Supply: log1p(Supply Qty),M3 + store x weather,161548,140,0.03022203048393013,38,added block,1.795896427887759,25,0.01796233884734888
+Supply: log1p(Supply Qty),M4 + category x weather,161548,140,0.04460882413070266,78,added block,12.388947553507993,40,0.0
+Supply: log1p(Supply Qty),M5 = M2 + month dummies (seasonal control),161548,140,0.03562893818410939,24,added block,1.3462517658532456,6,0.24079466865099586

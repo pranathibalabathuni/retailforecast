@@ -1,0 +1,20 @@
+# Core (used and tested)
+numpy
+pandas
+scipy
+scikit-learn>=1.4
+matplotlib
+openpyxl
+xlsxwriter
+joblib
+python-docx
+# Dashboard (written but NOT executed for the reported results)
+streamlit
+plotly
+# Optional benchmarks listed in the project specification (code in src/optional_backends.py; not executed for the reported results)
+statsmodels
+xgboost
+lightgbm
+catboost
+shap
+tensorflow
